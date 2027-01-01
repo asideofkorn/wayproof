@@ -34,6 +34,9 @@ EBRPD_URL = (
     "https://services2.arcgis.com/jeEP9c9zZoQQwtck/arcgis/rest/services/"
     "EBRPD_Parks/FeatureServer/0"
 )
+# Historical 2026-09-24 retrieval address, now retired by USGS. The live service is
+# PAD-US/PAD_US_4_1/MapServer/0, but its OBJECTIDs differ from NATIONAL_IDS below;
+# match records by Source_PAID rather than only swapping this URL.
 PADUS_FEE_URL = (
     "https://edits.nationalmap.gov/arcgis/rest/services/"
     "PAD-US/PAD_US/MapServer/0"

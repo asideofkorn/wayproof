@@ -1,0 +1,27 @@
+{
+  "artifact_format_version": 1,
+  "change_set_id": "wp-20270101-padus-fee-source-locator",
+  "operations": [
+    {
+      "action": "REPLACE",
+      "evidence_refs": [],
+      "knowledge_gap_refs": [],
+      "path": "canonical/v0/sources/source-usgs-padus-fee-manager-boundaries-20260924.json",
+      "reason": "Repair the relocated USGS PAD-US fee service locator; retain the original snapshot and its provenance",
+      "record_id": "source-usgs-padus-fee-manager-boundaries-20260924",
+      "record_type": "source"
+    },
+    {
+      "action": "ADD",
+      "evidence_refs": [],
+      "knowledge_gap_refs": [],
+      "path": "canonical/v0/observations/observation-padus-fee-service-relocation-20270101.json",
+      "reason": "Repair the relocated USGS PAD-US fee service locator; retain the original snapshot and its provenance",
+      "record_id": "observation-padus-fee-service-relocation-20270101",
+      "record_type": "observation"
+    }
+  ],
+  "schema_version": 0,
+  "status": "VALIDATED",
+  "summary": "Repair the USGS PAD-US fee service locator and record the verified relocation"
+}

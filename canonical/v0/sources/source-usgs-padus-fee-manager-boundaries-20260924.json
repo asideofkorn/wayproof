@@ -1,7 +1,7 @@
 {
   "artifact_format_version": 1,
   "record": {
-    "locator": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US/MapServer/0",
+    "locator": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0",
     "publisher": "U.S. Geological Survey",
     "source_id": "source-usgs-padus-fee-manager-boundaries-20260924"
   },

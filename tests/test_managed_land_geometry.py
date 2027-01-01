@@ -8,6 +8,7 @@ from pathlib import Path
 
 import pytest
 
+from wayproof.canonical_storage import load_canonical
 from wayproof.managed_land_geometry import (ManagedLandGeometryError,
                                             ManagedLandGeometryService)
 from wayproof.read_service import CanonicalReadService
@@ -75,3 +76,21 @@ def test_boundary_snapshot_hash_mismatch_fails_closed(tmp_path):
     with pytest.raises(ManagedLandGeometryError, match="hash mismatch"):
         service._snapshot({"path": "geometry/v0/snapshots/test.geojson",
                            "sha256": "0" * 64})
+
+
+def test_padus_fee_source_uses_live_service_and_keeps_snapshot_provenance():
+    records = load_canonical(ROOT)
+    source_id = "source-usgs-padus-fee-manager-boundaries-20260924"
+    source = next(item for item in records.sources if item.source_id == source_id)
+    assert source.locator.endswith("/PAD-US/PAD_US_4_1/MapServer/0")
+    relocation = next(
+        item for item in records.observations
+        if item.observation_id == "observation-padus-fee-service-relocation-20270101"
+    )
+    assert relocation.source_id == source_id
+    assert "YOSE 3484 to 1670" in relocation.content
+    snapshot = json.loads((
+        ROOT / "geometry/v0/snapshots/"
+        "usgs-padus-national-park-fee-boundaries-20260924.geojson"
+    ).read_text(encoding="utf-8"))
+    assert snapshot["wayproof"]["source_service"].endswith("/PAD-US/PAD_US/MapServer/0")
