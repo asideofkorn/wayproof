@@ -1,0 +1,14 @@
+{
+  "artifact_format_version": 1,
+  "record": {
+    "artifact_refs": [],
+    "content": "The USGS service previously recorded at https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US/MapServer/0 returned 404 (service not found); the same server lists PAD_US_4_1, layer PADUS4_1Fee. Its Kings Canyon, Lassen Volcanic, Sequoia and Yosemite National Park records match the 2026-09-24 snapshot by Source_PAID, GIS_Acres, Src_Date and normalized display geometry. OBJECTID values differ: KICA 3459 to 1645, LAVO 3462 to 1648, SEQU 3473 to 1659, YOSE 3484 to 1670. Snapshot feature identifiers refer to the earlier service.",
+    "observation_id": "observation-padus-fee-service-relocation-20270101",
+    "observed_at": null,
+    "observer": "",
+    "retrieved_at": "2027-01-01T00:00:00+00:00",
+    "source_id": "source-usgs-padus-fee-manager-boundaries-20260924"
+  },
+  "record_type": "observation",
+  "schema_version": 0
+}
